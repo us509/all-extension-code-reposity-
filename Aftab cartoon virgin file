@@ -1,1 +1,21 @@
-1.1
+1.2
+VisionPro Media & AI Studio — Version 1.2 Release Notes
+Version 1.2 is a major upgrade over Version 1.1, introducing smarter multi-key AI management, offline audio/video editing, new creative AI tools, and stronger accessibility features.
+1. Upgraded AI & API Engine
+ * 3-Key API Manager & Auto-Rotation: Unlike Version 1.1 (which supported only a single Gemini key), Version 1.2 lets you save up to 3 API keys per provider (Gemini, Groq, OpenRouter, OpenAI) with automatic key rotation when a key hits its quota or rate limit.
+ * Smart AI Routing & Model Updater: Text-heavy tools now route efficiently through Groq/OpenRouter/Gemini with automatic fallback, plus a new Update Models option and AI & TTS API Key Websites directory in Settings.
+2. Brand-New Tools & Features Added in v1.2
+ * Text Scripter Pro: Multi-model script generator with dedicated modes for Story Scripts, Verified Live News (BBC Urdu, BBC World & Google News), Today's Historical Importance, Senior Developer / AI Prompt Engineer, YouTube Scripts, Podcasts, Speeches, and Social Media Posts.
+ * Text Analyser & Part Splitter: Count exact characters (with/without spaces), words, lines, paragraphs, and estimated reading time, plus split long text into parts with one-tap Append to Clipboard.
+ * Text to Image Generator: Create AI images from text prompts with built-in AI Describe Image, save, and share options.
+ * Multi-AI TTS Studio: Added support for ElevenLabs, Sarvam AI, and MiniMax alongside Gemini Pro TTS.
+ * Offline Audio & Video Editors + Voice+Music Mixer: Trim, delete, or silence ranges, apply fade in/out, remove background music/noise, join audios, adjust voice/music volume sliders, and control editing with Urdu & English offline voice commands.
+ * Link Generator (Private): Instantly generate clean WhatsApp, Instagram, Facebook, TikTok, YouTube, Telegram, X, and Email links without saving any data.
+ * AI Password Generator (Private): Generate strong custom or AI-crafted passwords with length/character controls and zero storage.
+ * Camera Currency & Medicine Reader: Accessible reader for identifying banknotes and reading medicine names, strengths, and expiry dates via camera or gallery.
+ * Smart Voice Assistant & Daily AI Briefing: Ask questions by voice or text with live verified BBC/Google News and real-time Open-Meteo weather updates.
+ * Helpful Apps & Websites for Blind: Expanded with the ability to add and manage your own custom apps and websites.
+3. Studio & Reader Enhancements
+ * Gemini Pro TTS, AI Podcast & Text-to-Video v1.2: Added Enhance Script/Prompt, Auto Pause (0–6s) between scenes/turns, Background Music with Audio Ducking, and separate Voice/Music volume sliders.
+ * Read PDF with AI: Added fast background rendering and integrated in-screen audio generation without switching screens.
+A heartfelt thank you to Hafiz Zeeshan, Hashmat, and Usman for your continuous support, feedback, and cooperation in making this release possible!
